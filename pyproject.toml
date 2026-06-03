@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icosahedral-golden-gates"
+version = "0.1.0"
+description = "Verification & benchmarking toolkit for the icosahedral super-golden-gate set for PU(2). Packages established results (Parzanchevski-Sarnak, Blackman-Stier) with engineering, a Galois-stability verification, and reproducible benchmarks. Not a novelty claim."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Selection-Cost Labs" }]
+keywords = ["quantum-computing", "gate-synthesis", "golden-gates", "icosahedral", "PU(2)", "Clifford+T"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+# the synthesizer/benchmark additionally require a local Blackman-Stier checkout
+# (not bundled; unlicensed) plus these:
+synth = ["sympy", "mpmath"]
+
+[project.urls]
+Homepage = "https://github.com/OWNER/icosahedral-golden-gates"
+Documentation = "https://github.com/OWNER/icosahedral-golden-gates/blob/main/docs/theory.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

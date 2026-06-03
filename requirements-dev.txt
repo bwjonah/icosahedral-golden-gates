@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=7
+# Synthesis + benchmarks ALSO require a local Blackman-Stier checkout
+# (not bundled; unlicensed; https://math.berkeley.edu/~zstier/icosahedral/) plus:
+sympy
+mpmath

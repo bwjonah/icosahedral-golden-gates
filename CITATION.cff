@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this toolkit, please cite it together with the upstream works it packages (Parzanchevski-Sarnak 2018 and Blackman-Stier 2022)."
+title: "Icosahedral Golden Gates — verification & benchmarking toolkit"
+abstract: >-
+  An engineering and benchmarking toolkit for the icosahedral super-golden-gate
+  set for PU(2). Provides a clean-room construction and Galois-stability
+  verification of the binary icosahedral group 2I in SU(2) (traces in Q(sqrt5),
+  degree-<=2 characteristic polynomials, <=1 qubit per irreducible block), a word
+  evaluator, a thin adapter over the (separately installed, unlicensed)
+  Blackman-Stier synthesizer, and a reproducible benchmark of involution-gate
+  count vs precision against Clifford+T. Packages established results; not a
+  novelty claim.
+type: software
+version: 0.1.0
+date-released: 2026-06-03
+license: MIT
+authors:
+  - name: "Selection-Cost Labs"
+keywords:
+  - quantum computing
+  - gate synthesis
+  - golden gates
+  - icosahedral
+  - PU(2)
+  - Clifford+T
+references:
+  - type: article
+    title: "Super-Golden-Gates for PU(2)"
+    authors:
+      - family-names: Parzanchevski
+        given-names: Ori
+      - family-names: Sarnak
+        given-names: Peter
+    journal: "Advances in Mathematics"
+    volume: 327
+    start: 869
+    end: 901
+    year: 2018
+    doi: 10.1016/j.aim.2017.06.022
+    notes: "arXiv:1704.02106 — the construction."
+  - type: article
+    title: "Fast Navigation with Icosahedral Golden Gates"
+    authors:
+      - family-names: Blackman
+        given-names: "Terrence Richard"
+      - family-names: Stier
+        given-names: Zachary
+    year: 2022
+    notes: "arXiv:2205.03007 — the synthesis algorithm wrapped here (not bundled; unlicensed)."
+  - type: article
+    title: "Short paths in PU(2)"
+    authors:
+      - family-names: Stier
+        given-names: Zachary
+    year: 2021
+    notes: "arXiv:2012.04695 — the matched Clifford+T factorization used in the benchmark."
